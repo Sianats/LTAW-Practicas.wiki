@@ -1,5 +1,5 @@
 
-Este es el enlace para ir a [mi wiki](https://github.com/Sianats/LTAW-Practicas/wiki)
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki">Página principal</a></li>
 
 ## Indice
 
