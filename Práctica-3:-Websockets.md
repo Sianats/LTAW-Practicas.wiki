@@ -2,7 +2,7 @@
 <p><img src="https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P3/p3.jpg" alt="portada"></p>
 <h1>Índice</h1>
 <ul>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/_new#introducci%C3%B3n">Introducción </a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#introducci%C3%B3n">Introducción </a></li>
 <li>
 <a href="https://github.com/Sianats/LTAW-Practicas/wiki/_new#documentación-técnica">Documentación técnica</a>
 <ul>
