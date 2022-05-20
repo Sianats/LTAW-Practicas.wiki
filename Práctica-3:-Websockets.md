@@ -4,14 +4,16 @@
 <ul>
 <li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#introducci%C3%B3n">Introducción </a></li>
 <li>
-<a href="https://github.com/Sianats/LTAW-Practicas/wiki/_new#documentación-técnica">Documentación técnica</a>
+<a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#documentaci%C3%B3n-t%C3%A9cnica">Documentación técnica</a>
 <ul>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/_new#Front-end">Front-end</a></li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/_new#Back-end">Back-end</a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#front-end">Front-end</a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#back-end">Back-end</a></li>
 </ul>
 </li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/_new#manual-de-usuario">Manual de usuario</a></li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/_new#mejoras">Mejoras</a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#manual-de-usuario">Manual de usuario</a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#mejoras">Mejoras</a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#autores">Autores</a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#licencia">Licencia</a></li>
 </ul>
 
 <h2>Introducción</h2>
