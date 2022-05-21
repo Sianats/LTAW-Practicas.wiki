@@ -1,20 +1,14 @@
-<h1>Práctica 1: Node.js: Tienda básica</h1>
-<p><img src="https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P1/portada.jpg" alt="portada"></p>
-<h1>Índice</h1>
-<ul>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#introducci%C3%B3n">Introducción </a></li>
-<li>
-<a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#documentaci%C3%B3n-t%C3%A9cnica">Documentación técnica</a>
-<ul>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#front-end">Front-end</a></li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#back-end">Back-end</a></li>
-</ul>
-</li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#manual-de-usuario">Manual de usuario</a></li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#mejoras">Mejoras</a></li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#autores">Autores</a></li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#licencia">Licencia</a></li>
-</ul>
+# Práctica 1: Node.js: Tienda básica
+![](https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P1/portada.jpg)
+# Índice
+* [Introducción](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#introducci%C3%B3n)
+* [Documentación técnica](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#documentaci%C3%B3n-t%C3%A9cnica)
+  *  [Front-end](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#front-end)
+  *  [Back-end](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#back-end)
+* [Manual de usuario](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#manual-de-usuario)
+* [Mejoras](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#mejoras)
+* [Autores](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#autores)
+* [Licencia](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#licencia)
 
 <h2>Introducción</h2>
 <p>El objetivo de esta práctica es hacer la aplicación web de una tienda básica, que integre el servidor web (back-end) como la presentación al usuario (front-end) usando Node.js y aplicando los conocimientos obtenidos en CSAAI para desarrollar el front-end.
