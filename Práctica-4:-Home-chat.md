@@ -3,28 +3,25 @@
 ![](https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P4/portada.jpg)
 # Índice
 
-* [Introducción](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#introducci%C3%B3n)
-* [Documentación técnica](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#documentaci%C3%B3n-t%C3%A9cnica)
-  * [Front-end](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#front-end)
-  * [Back-end](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#back-end)
-* [Manual de usuario](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#manual-de-usuario)
-* [Mejoras](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#mejoras)
-* [Autores](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#autores)
-* [Licencia](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#licencia)
+* [Introducción](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Home-chat#introducci%C3%B3n)
+* [Documentación técnica](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Home-chat#documentaci%C3%B3n-t%C3%A9cnica)
+  * [Front-end](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Home-chat#front-end)
+  * [Back-end](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Home-chat#back-end)
+* [Manual de usuario](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Home-chat#manual-de-usuario)
+* [Mejoras](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Home-chat#mejoras)
+* [Autores](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Home-chat#autores)
+* [Licencia](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-4:-Home-chat#licencia)
 
 
 ## Introducción
-El objetivo de esta práctica es ampliar la tienda on-line de la práctica 1 para incluir las nuevas características que se indican en los siguientes apartados.
+El objetivo de esta práctica es convertir el servidor de Chat de la práctica 3 en una aplicación Electron nativa. Esta, tiene una interfaz gráfica que muestra la siguiente información:
 
-**Base de datos en fichero JSON**
-
-La tienda deberá tener una base de datos implementada en el fichero tienda.json. Debe contener los siguientes datos:
-
-* Usuarios: Todos los usuarios registrados en la tienda. Debe haber al menos dos: el usuario root y un usuario normal. Cada usuario tiene un nombre (el que se usa para el login), un nombre real y una dirección de correo
-
-* Productos: Todos los productos disponibles en la tienda. Para cada producto, al menos se deberá tener la siguiente información: nombre, descripción, precio y cantidad en stock
-
-* Pedidos: Registro de los pedidos realizados. Cada pedido contiene la siguiente información: nombre de usuario, dirección de envío, numero de la tarjeta y una lista con los nombres de los productos comprados (Supondremos que la cantidad es siempre 1 para simplificar)
+* Versión de node
+* Versión de Electron
+* Versión de Chrome
+* URL a la que se deben conectar los clientes para chatear
+* Mostrar los mensajes que llegan al servidor, del resto de usuarios
+* Botón de pruebas para enviar un mensaje a todos los clientes conectados
 
 
 ## Documentación técnica:
