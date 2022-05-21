@@ -1,5 +1,5 @@
 <h1>Práctica 3: Chat con Websockets</h1>
-<p><img src="https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P3/portada.png" alt="portada"></p>
+<p><img src="https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P3/portada.jpg" alt="portada"></p>
 <h1>Índice</h1>
 <ul>
 <li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#introducci%C3%B3n">Introducción </a></li>
