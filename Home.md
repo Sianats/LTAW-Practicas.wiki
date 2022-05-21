@@ -6,7 +6,7 @@
 * [Sobre mí](https://github.com/Sianats/LTAW-Practicas/wiki#sobre-mi)
   *  [Aspiraciones personales](https://github.com/Sianats/LTAW-Practicas/wiki#aspiraciones-personales)
   *  [Aspiraciones profesionales](https://github.com/Sianats/LTAW-Practicas/wiki#aspiraciones-profesionales)
-* <a href="">Descripción técnica de mi equipo</a>
+* [Descripción técnica de mi equipo](https://github.com/Sianats/LTAW-Practicas/wiki#descripci%C3%B3n-t%C3%A9cnica-de-mi-equipo)
 * [Enlaces](https://github.com/Sianats/LTAW-Practicas/wiki#enlaces)
 * [Autores](https://github.com/Sianats/LTAW-Practicas/wiki#autores)
 * [Licencia](https://github.com/Sianats/LTAW-Practicas/wiki#licencia)
