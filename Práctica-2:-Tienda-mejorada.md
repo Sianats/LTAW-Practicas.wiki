@@ -3,14 +3,14 @@
 ![](https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P2/portada.jpg)
 # Índice
 
-* [Introducción](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#introducci%C3%B3n)
-* [Documentación técnica](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#documentaci%C3%B3n-t%C3%A9cnica)
-  * [Front-end](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#front-end)
-  * [Back-end](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#back-end)
-* [Manual de usuario](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#manual-de-usuario)
-* [Mejoras](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#mejoras)
-* [Autores](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#autores)
-* [Licencia](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#licencia)
+* [Introducción](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#introducci%C3%B3n)
+* [Documentación técnica](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#documentaci%C3%B3n-t%C3%A9cnica)
+  * [Front-end](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#front-end)
+  * [Back-end](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#back-end)
+* [Manual de usuario](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#manual-de-usuario)
+* [Mejoras](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#mejoras)
+* [Autores](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#autores)
+* [Licencia](https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-2:-Tienda-mejorada#licencia)
 
 
 ## Introducción
@@ -47,4 +47,3 @@ Adjunto mi código, con sus funciones explicadas una a una en los comentarios de
 
 ## Licencia
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
-
