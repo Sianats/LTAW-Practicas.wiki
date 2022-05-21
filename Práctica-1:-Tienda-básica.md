@@ -2,18 +2,18 @@
 <p><img src="https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P1/portada.jpg" alt="portada"></p>
 <h1>Índice</h1>
 <ul>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#introducci%C3%B3n">Introducción </a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#introducci%C3%B3n">Introducción </a></li>
 <li>
-<a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#documentaci%C3%B3n-t%C3%A9cnica">Documentación técnica</a>
+<a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#documentaci%C3%B3n-t%C3%A9cnica">Documentación técnica</a>
 <ul>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#front-end">Front-end</a></li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#back-end">Back-end</a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#front-end">Front-end</a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#back-end">Back-end</a></li>
 </ul>
 </li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#manual-de-usuario">Manual de usuario</a></li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#mejoras">Mejoras</a></li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#autores">Autores</a></li>
-<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-3:-Websockets#licencia">Licencia</a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#manual-de-usuario">Manual de usuario</a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#mejoras">Mejoras</a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#autores">Autores</a></li>
+<li><a href="https://github.com/Sianats/LTAW-Practicas/wiki/Pr%C3%A1ctica-1:-Tienda-b%C3%A1sica#licencia">Licencia</a></li>
 </ul>
 
 <h2>Introducción</h2>
@@ -67,7 +67,7 @@ ver otros pulsando en productos->frío). También puedes ir a 'Acerca de' o 'Con
 <p>Al pulsar en la foto de un producto, nos aparece la página específica de este, con más información:
 <img src="https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P1/3.png" alt=""; width="800px"></p>
 <p>Si pulsas o intentas acceder a algún recurso que no está disponible (como por ejemplo las opciones carrito, usuario o búsqueda) te llevará
-a la página de error. En ella puedes volver a la página de los productos pulsando el enlace de debajo del gif.
+a la página de error. En ella puedes volver a la página de los productos pulsando el enlace de debajo del gif.<br>
 <img src="https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P1/4.png" alt=""; width="800px"></p>
 
 <h2>Mejoras</h2>
