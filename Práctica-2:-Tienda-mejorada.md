@@ -32,15 +32,27 @@ Mi código de esta práctica se encuentra en mi [Repositorio 2](https://github.c
 ### Front-end
 Tanto en los css como en el html, hay especificaciones de qué hace cada cosa. Por lo que solo me queda enseñar el resultado estético.
 
+Al iniciar el servidor en tu web aparece la siguiente página:
+
 ![](https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P2/a.png)
+
+En ella, puedes pulsar el icono de usuario para iniciar sesión:
 
 ![](https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P2/b.png)
 
+Una vez con la sesión iniciada, aparecerá tu nombre de usuario (donde antes estaba el icono):
+
 ![](https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P2/c.png)
+
+Con la sesión ya iniciada, ahora puedes añadir productos al carrito. Una vez añadidos, deberían aparecerte las cookies con el nombre de cada producto añadido al carro:
 
 ![](https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P2/d.png)
 
+Después, accede al icono del carro para formalizar tu compra:
+
 ![](https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P2/e.png)
+
+Una vez finalizada la compra y si todo ha ido bien, te aparecerá este mensaje de despedida, con un resumen de tus productos adquiridos:
 
 ![](https://github.com/Sianats/LTAW-Practicas/blob/main/P0/wiki/P2/f.png)
 
@@ -215,7 +227,14 @@ console.log("Escuchando en puerto: " + PUERTO);
 ```
 
 ## Manual de usuario
+Al igual que en la práctica 1, deberás tener instalado Node.js para poder usar e iniciar mi web. 
+Al descargarte mi repositorio, accede a la carpeta P2 y abre su terminal. Escribe el comando `node tienda.js` y, después, accede a tu navegador e introduce la URL `localhost:9090`. 
+Desde mi página principal puedes ver toda la tienda, pero no comprar(si intentas añadir algo al carro sin iniciar sesión, te redigirá a la página de error). Para poder hacerlo, debes pulsar el icono de usuario e iniciar sesión. ¡Tranquil@! no necesitas registrarte, solo deberás introducir uno de los siguientes usuarios que ya están establecidos en mi servidor:
+* Root
+* Pep89
 
+Asegúrate de escribirlos tal cual (mayúsculas incluidas), o no reconocerá el usuario y te redigirá a la página de error (si todo va correctamente deberías volver a la página principal). 
+¡Después de iniciar sesión ya podrás comprar mis productos!. Añade todos los que quieras al carro y, cuando lo tengas todo, accede al icono del carro de la compra. Ahí te pedirá formalizar tu compra por los items con tu tarjeta de crédito y tu dirección. Una vez hecho el pago, te enseñará un resumen de tu compra y ¡Listo!, ya has comprado en mi tienda.
 
 ## Autores
 * [Anaïs Torres Martínez](https://github.com/Sianats)
