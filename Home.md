@@ -17,7 +17,7 @@ El objetivo de esta práctica es hacer la wiki de las prácticas de la asignatur
 
 
 ## Sobre mi:
-Soy una persona dinámica y nerviosa (¿estarán relacionadas?). Trabajo cada verano en trabajos como Camarera, coctelera, chófer... y también tengo experiencia en trabajos puntuales como azafata en eventos o apoyo en cocina/sala. Me gusta trabajar (porque me gusta el dinero lol), pero la verdad es que me gusta más estar tirada en la cama viendo tik tok con mi gato. No creo que haga falta saber mucho más de mi porque no hay nada más interesante que contar. Mi color favorito es el verde lo que me hace claramente no hetero.
+Soy una persona dinámica y nerviosa (¿estarán relacionadas?). Trabajo cada verano en trabajos como Camarera, coctelera, chófer... y también tengo experiencia en trabajos puntuales como azafata en eventos o apoyo en cocina/sala. Me gusta trabajar (porque me gusta el dinero lol), pero la verdad es que me gusta más estar tirada en la cama viendo tik tok con mi gato. No creo que haga falta saber mucho más de mi porque no hay nada más interesante que contar. Mi color favorito es el verde agua.
 
 ### Aspiraciones personales
 La verdad es que podría enrollarme a contar una historia preciosa pero mi único sueño en la vida es ser millonaria y, por lo tanto:
